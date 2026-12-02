@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "foxapis",
+  "displayName": "FoxAPIs",
+  "version": "1.0.0",
+  "description": "Company and people data in Antigravity: SEC Form D raises, layoff notices, executive changes, vendor risk, ownership and work emails.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which companies filed a Form D in New York this week?",
+    "Check this vendor for layoffs, executive departures and silence on its changelog: example.com",
+    "Find recent layoff notices for Amazon"
+  ],
+  "author": {
+    "name": "FoxAPIs",
+    "url": "https://foxapis.com"
+  },
+  "homepage": "https://foxapis.com/mcp-server/",
+  "repository": "https://github.com/OsakaSaul/foxapis-antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["foxapis", "sec", "form-d", "layoffs", "company-data", "enrichment"]
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "data": {
+      "url": "https://foxapis.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FOXAPIS_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "FOXAPIS_API_KEY",
+          "title": "FoxAPIs key",
+          "description": "Starts with fxp_live_. The tools whose names start with free_ work without it; the others spend credits.",
+          "link": "https://foxapis.com/trial"
+        }
+      ]
+    }
+  }
+}
